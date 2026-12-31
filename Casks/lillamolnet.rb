@@ -2,25 +2,25 @@
 cask "lillamolnet" do
   binary "lillamolnet", target: "lm"
 
-  version "0.20.0"
+  version "0.21.0"
 
   on_macos do
     on_arm do
-      sha256 "a10d8c149f886816fde8dadb48a17b2001f52c358a6de884f63c1b7f361177c3"
+      sha256 "96735103279c15c1025648c278c8d30c24809eb06846310cb5ce1fb48b69bd5f"
       url "https://github.com/lillamolnet/cli/releases/download/v#{version}/lillamolnet_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "172e5f0f587d2f8ce5ee2ffbd5929a4e0dcd88576c79d7d3ea20e2466644e694"
+      sha256 "965471aa15acc5f343ef7b96b50291e214c33e42091cbafee0810df087dc150d"
       url "https://github.com/lillamolnet/cli/releases/download/v#{version}/lillamolnet_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "03a231760eb29579cc18c912d415da998fdb07d6b6af72e837b2f96faa84f0ce"
+      sha256 "597316808cea0559c811aa63a75d773acfaf7e8446b96b8f1fcba4c5032b85b7"
       url "https://github.com/lillamolnet/cli/releases/download/v#{version}/lillamolnet_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "55cc045e4f2c6a533fffed58c666bd6272bd6a69fc6ff7f5e75c2aa018506a5c"
+      sha256 "dd190e161c83a041e7ad682f4e95e9a8e2946d59c87b1420dfedd3f35556e41a"
       url "https://github.com/lillamolnet/cli/releases/download/v#{version}/lillamolnet_#{version}_linux_amd64.tar.gz"
     end
   end
